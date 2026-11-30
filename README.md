@@ -116,7 +116,7 @@ MCP-111T-315E/TT (Aliexpress or Digikey)
 
 0.1µF 1206 (Aliexpress or Digikey)
 
-Red LED 0805 Aliexpress
+Red LED 1206 Aliexpress
 
 # Monitoring Circuit Voltmeter
 
@@ -138,7 +138,7 @@ TLV3704IN
 
 4q 750ohm resistor (Aliexpress or Digikey)
 
-4q Red LEDS 0805
+4q Red LEDS 1206
 
 10Kohm Resistor (Aliexpress or Digikey)
 
