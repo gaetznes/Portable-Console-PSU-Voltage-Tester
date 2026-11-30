@@ -9,6 +9,8 @@ Unregulated 9v to 10v.
 
 I have yet to test it but as it stand, it looks to be finialized
 
+Kicad files and Gerber Zip files have been added.
+
 Additional information below.
 
 
