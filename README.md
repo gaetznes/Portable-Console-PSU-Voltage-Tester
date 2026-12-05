@@ -7,9 +7,9 @@ Unregulated 9v to 10v.
 
 # Still in Development
 
-I have yet to test it but as it stand, it looks to be finialized
+I have yet to test it but as it stand, errors were found. 
 
-Kicad files and Gerber Zip files have been added.
+Kicad files and Gerber Zip files have been added if you want to make corrections on your own.
 
 Additional information below.
 
